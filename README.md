@@ -33,21 +33,21 @@ Je conçois et développe des applications **mobiles** (Flutter / Dart) et **web
 
 | Projet | Description | Stack |
 |---|---|---|
-| **Racines** 🌳 | SaaS d'arbres généalogiques pour les familles camerounaises : unions multiples, arbre interactif, confidentialité des vivants, FR/EN. <br/>🔗 [racines-henna.vercel.app](https://racines-henna.vercel.app) | Next.js 15 · TypeScript · Supabase |
-| **Billetterie « Tout en Blanc 2026 »** 🎟️ | Billetterie d'événement : inscription, paiement Mobile Money validé par les organisateurs, billet avec QR code et scan à l'entrée. <br/>🔗 [bt.tilstack.me](https://bt.tilstack.me) · [code](https://github.com/TilStack/Billeterie) | Python · HTML |
+| **Racines** 🌳 | SaaS d'arbres généalogiques pour les familles camerounaises : unions multiples, arbre interactif, confidentialité des vivants, FR/EN. <br/>🔗 [rc.tilstack.me](https://rc.tilstack.me) | Next.js 15 · TypeScript · Supabase · Claude |
+| **Billetterie « Tout en Blanc 2026 »** 🎟️ | Billetterie d'événement : inscription, paiement Mobile Money validé par les organisateurs, billet avec QR code et scan à l'entrée. <br/>🔗 [bt.tilstack.me](https://bt.tilstack.me) · [code](https://github.com/TilStack/Billeterie) | Python · HTML · Claude |
 | **Otadex** 📚 | L'encyclopédie anime & manga : collection de personnages, système de rangs, multilingue. <br/>🔗 [otadex.tilstack.me](https://otadex.tilstack.me) · [code](https://github.com/Otadex-env/Otadex_v1) | Flutter · Dart · Firebase |
-| **Bulletin de Paie** 🧾 | Générateur gratuit et open source de bulletins de paie (Cameroun et autres pays), export PDF, sans envoi de données. <br/>🔗 [bp.tilstack.me](https://bp.tilstack.me) · [code](https://github.com/TilStack/Bulletin-de-Paie) | Next.js · TypeScript |
-| **Bibludo** 🎲 | Jeux bibliques gratuits en six langues pour les jeunes et les familles. <br/>🔗 [bibludo.vercel.app](https://bibludo.vercel.app) · [code](https://github.com/TilStack/bibludo) | Next.js · TypeScript |
-| **OuestInvest237** 🤝 | Mise en relation entre entreprises de l'Ouest Cameroun et investisseurs (maquette fonctionnelle, données fictives). <br/>🔗 [ouestinvest237.vercel.app](https://ouestinvest237.vercel.app) | TypeScript · Python |
+| **Bulletin de Paie** 🧾 | Générateur gratuit et open source de bulletins de paie (Cameroun et autres pays), export PDF, sans envoi de données. <br/>🔗 [bp.tilstack.me](https://bp.tilstack.me) · [code](https://github.com/TilStack/Bulletin-de-Paie) | Next.js · TypeScript · Claude |
+| **Bibludo** 🎲 | Jeux bibliques gratuits en six langues pour les jeunes et les familles. <br/>🔗 [bibludo.tilstack.me](https://bibludo.tilstack.me) · [code](https://github.com/TilStack/bibludo) | Next.js · TypeScript |
+| **OuestInvest237** 🤝 | Mise en relation entre entreprises de l'Ouest Cameroun et investisseurs (maquette fonctionnelle, données fictives). <br/>🔗 [ouestinvest237.vercel.app](https://ouestinvest237.vercel.app) | TypeScript · Python · Claude |
 | **tilstack.me** 💼 | Mon portfolio personnel. <br/>🔗 [tilstack.me](https://tilstack.me) · [code](https://github.com/TilStack/myportofoliov2) | Angular 20 · TypeScript |
-| **Page de liens** 🔗 | Tous mes liens, applications et contacts, FR/EN, thème clair/sombre. <br/>🔗 [cont.tilstack.me](https://cont.tilstack.me) · [code](https://github.com/TilStack/TilStackCont) | Angular 20 |
+| **Page de liens** 🔗 | Tous mes liens, applications et contacts, FR/EN, thème clair/sombre. <br/>🔗 [cont.tilstack.me](https://cont.tilstack.me) · [code](https://github.com/TilStack/TilStackCont) | Angular 20 · Claude |
 
 ## En cours de construction
 
 | Projet | Description | Stack |
 |---|---|---|
-| **L'Ardoise** 📒 | Le cahier de crédit du boutiquier sur mobile, utilisable hors ligne, avec remboursement par Mobile Money. <br/>🔗 [code](https://github.com/TilStack/ardoise) | Flutter · NestJS · PostgreSQL |
-| **KAIROS** ✝️ | Jeu mobile narratif d'éducation biblique. <br/>🔗 [code](https://github.com/TilStack/kairos) | Flutter · Dart |
+| **L'Ardoise** 📒 | Le cahier de crédit du boutiquier sur mobile, utilisable hors ligne, avec remboursement par Mobile Money. <br/>🔗 [code](https://github.com/TilStack/ardoise) | Flutter · NestJS · PostgreSQL · Claude |
+| **KAIROS** ✝️ | Jeu mobile narratif d'éducation biblique. <br/>🔗 [code](https://github.com/TilStack/kairos) | Flutter · Dart · Claude |
 
 ## 💻 Tech Stack
 
