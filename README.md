@@ -26,8 +26,8 @@
 Je conçois et développe des applications **mobiles** (Flutter / Dart) et **web** (Angular, Node.js), du front jusqu'à l'API et au déploiement. J'utilise aussi l'**IA** pour automatiser mon travail : skills Claude personnalisés, génération de vidéos, traitement d'images par lots.
 
 - ✍️ J'écris régulièrement des articles sur [zerofiltre.tech](https://zerofiltre.tech/articles) et sur mon blog [tilstack.me/blog](https://tilstack.me/blog)
-- 💬 Demandez-moi des infos sur **Flutter, Angular, Node.js (Express et NestJS)**
-- 📫 Me contacter : **israel01tientcheu@gmail.com** · **tientcheuisrael@gmail.com**
+- 💬 Demandez-moi des infos sur **l’IA, Flutter et la gestion de projets en général**
+- 📫 Me contacter : **contact@tilstack.me**
 
 ## Projets en vedette
 
