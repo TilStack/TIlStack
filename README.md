@@ -25,7 +25,7 @@
 
 Je conçois et développe des applications **mobiles** (Flutter / Dart) et **web** (Angular, Node.js), du front jusqu'à l'API et au déploiement. J'utilise aussi l'**IA** pour automatiser mon travail : skills Claude personnalisés, génération de vidéos, traitement d'images par lots.
 
-- ✍️ J'écris régulièrement des articles sur [zerofiltre.tech](https://zerofiltre.tech/articles)
+- ✍️ J'écris régulièrement des articles sur [zerofiltre.tech](https://zerofiltre.tech/articles) et sur mon blog [tilstack.me/blog](https://tilstack.me/blog)
 - 💬 Demandez-moi des infos sur **Flutter, Angular, Node.js (Express et NestJS)**
 - 📫 Me contacter : **israel01tientcheu@gmail.com** · **tientcheuisrael@gmail.com**
 
@@ -37,7 +37,7 @@ Je conçois et développe des applications **mobiles** (Flutter / Dart) et **web
 | **Billetterie « Tout en Blanc 2026 »** 🎟️ | Billetterie d'événement : inscription, paiement Mobile Money validé par les organisateurs, billet avec QR code et scan à l'entrée. <br/>🔗 [bt.tilstack.me](https://bt.tilstack.me) · [code](https://github.com/TilStack/Billeterie) | Python · HTML · Claude |
 | **Otadex** 📚 | L'encyclopédie anime & manga : collection de personnages, système de rangs, multilingue. <br/>🔗 [otadex.tilstack.me](https://otadex.tilstack.me) · [code](https://github.com/Otadex-env/Otadex_v1) | Flutter · Dart · Firebase |
 | **Bulletin de Paie** 🧾 | Générateur gratuit et open source de bulletins de paie (Cameroun et autres pays), export PDF, sans envoi de données. <br/>🔗 [bp.tilstack.me](https://bp.tilstack.me) · [code](https://github.com/TilStack/Bulletin-de-Paie) | Next.js · TypeScript · Claude |
-| **Bibludo** 🎲 | Jeux bibliques gratuits en six langues pour les jeunes et les familles. <br/>🔗 [bibludo.tilstack.me](https://bibludo.tilstack.me) · [code](https://github.com/TilStack/bibludo) | Next.js · TypeScript |
+| **Bibludo** 🎲 | Jeux bibliques gratuits en six langues pour les jeunes et les familles. <br/>🔗 [bibludo.tilstack.me](https://bibludo.tilstack.me) · [code](https://github.com/TilStack/bibludo) | Next.js · TypeScript · Claude |
 | **OuestInvest237** 🤝 | Mise en relation entre entreprises de l'Ouest Cameroun et investisseurs (maquette fonctionnelle, données fictives). <br/>🔗 [ouestinvest237.vercel.app](https://ouestinvest237.vercel.app) | TypeScript · Python · Claude |
 | **tilstack.me** 💼 | Mon portfolio personnel. <br/>🔗 [tilstack.me](https://tilstack.me) · [code](https://github.com/TilStack/myportofoliov2) | Angular 20 · TypeScript |
 | **Page de liens** 🔗 | Tous mes liens, applications et contacts, FR/EN, thème clair/sombre. <br/>🔗 [cont.tilstack.me](https://cont.tilstack.me) · [code](https://github.com/TilStack/TilStackCont) | Angular 20 · Claude |
